@@ -40,8 +40,8 @@ android {
         applicationId = applicationIdOverride ?: "com.terz.music"
         minSdk = 26
         targetSdk = 36
-        versionCode = 30
-        versionName = "0.9.4"
+        versionCode = 31
+        versionName = "0.9.5"
         val baseVersionName = requireNotNull(versionName)
         buildConfigField("String", "BASE_VERSION_NAME", "\"$baseVersionName\"")
         buildCommit?.let { versionName = "$baseVersionName+$it" }
@@ -186,6 +186,10 @@ android {
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
+    }
+
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
     }
 
     lint {

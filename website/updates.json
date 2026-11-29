@@ -1,33 +1,40 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "tag_name": "v0.9.4",
-    "name": "Terz 0.9.4",
-    "body": "Terz Team developer credit, Terz-only branding, and in-app update checks. Discord presence is paused until a Terz Discord application ID is configured.",
-    "published_at": "2026-11-29T07:14:35Z",
+    "tag_name": "v0.9.5",
+    "name": "Terz 0.9.5",
+    "body": "Fixes the crash when opening About. The About screen now loads the Terz logo from a Compose-compatible PNG instead of adaptive-icon XML.",
+    "published_at": "2026-11-29T09:06:15Z",
     "assets": [
       {
-        "name": "Terz-v0.9.4.apk",
-        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.4.apk",
-        "size": 28109403,
-        "sha256": "805bcb6178df588780ba21326046d1fbd15b2ac8ce7fa599c64b2da5717c2a65"
+        "name": "Terz-v0.9.5.apk",
+        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.5.apk",
+        "size": 28170899,
+        "sha256": "2340c9f6fe56b9e61cf8dd70317ddfca280d081ba4cf0d28506bc61203a62b28"
       }
     ]
   },
   "releases": [
     {
-      "tag_name": "v0.9.4",
-      "name": "Terz 0.9.4",
-      "body": "Terz Team developer credit, Terz-only branding, and in-app update checks. Discord presence is paused until a Terz Discord application ID is configured.",
-      "published_at": "2026-11-29T07:14:35Z",
+      "tag_name": "v0.9.5",
+      "name": "Terz 0.9.5",
+      "body": "Fixes the crash when opening About. The About screen now loads the Terz logo from a Compose-compatible PNG instead of adaptive-icon XML.",
+      "published_at": "2026-11-29T09:06:15Z",
       "assets": [
         {
-          "name": "Terz-v0.9.4.apk",
-          "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.4.apk",
-          "size": 28109403,
-          "sha256": "805bcb6178df588780ba21326046d1fbd15b2ac8ce7fa599c64b2da5717c2a65"
+          "name": "Terz-v0.9.5.apk",
+          "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.5.apk",
+          "size": 28170899,
+          "sha256": "2340c9f6fe56b9e61cf8dd70317ddfca280d081ba4cf0d28506bc61203a62b28"
         }
       ]
+    },
+    {
+      "tag_name": "v0.9.4",
+      "name": "Terz 0.9.4",
+      "body": "Terz Team developer credit, Terz-only branding, and in-app update checks.",
+      "published_at": "2026-11-29T07:14:35Z",
+      "assets": []
     },
     {
       "tag_name": "v0.9.3",
