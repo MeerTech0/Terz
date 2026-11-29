@@ -1,0 +1,30 @@
+Terz source and licensing information
+=====================================
+
+Terz for Android is maintained by Terz Team and is a modified build of
+Meld (based on Metrolist). Original copyright and GPL notices are preserved.
+Original source: https://github.com/FrancescoGrazioso/Meld
+Upstream revision: c4ece2be95b6dcb61aeb0ca9dfb7f0c25a529056
+License: GNU General Public License, version 3.0 (GPL-3.0)
+License text: https://github.com/FrancescoGrazioso/Meld/blob/c4ece2be95b6dcb61aeb0ca9dfb7f0c25a529056/LICENSE
+
+Terz changes: app display name, application ID, lime/dark color defaults,
+user-supplied play/wave icon, selectable glass theme, localized branding,
+Terz Team developer credit, and a Terz-only update feed. Optional Discord
+presence is unavailable until Terz has its own Discord application ID.
+Music and account features remain from the original project.
+Signed APK: https://terz-music.vercel.app/downloads/Terz-v0.9.4.apk
+Modified source archive: https://terz-music.vercel.app/downloads/Terz-source-v0.9.4.tar.gz
+APK SHA-256: 805bcb6178df588780ba21326046d1fbd15b2ac8ce7fa599c64b2da5717c2a65
+
+Build: install JDK 21 and Android SDK Platform 37, then run
+  ./gradlew :app:assembleFossRelease
+The Gradle release output is unsigned; sign with your own private release key.
+Never publish the signing keystore or its password.
+
+The Terz APK uses a new application ID (com.terz.music) and does not update
+or replace an existing Meld installation. Version 0.9.4 updates an existing
+Terz 0.9.3 installation because it uses the same signing key and a higher
+Android version code. Users on 0.9.3 must install 0.9.4 manually once; future
+releases are announced by the Terz update feed. Android asks for install
+confirmation. Terz is not an official Spotify, Google, YouTube, or Qobuz app.

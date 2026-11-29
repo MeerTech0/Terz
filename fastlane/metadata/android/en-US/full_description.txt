@@ -1,0 +1,12 @@
+Terz is an open-source Android music app maintained by Terz Team.
+
+Discover music with Spotify-powered recommendations, search, and playlists. Play through YouTube Music in one place.
+
+Features:
+- Background playback and personalized quick picks
+- Playlists, library management, and offline downloads
+- Live lyrics and audio controls
+- Optional Spotify account integration
+- Dark, light, dynamic, and frosted Glass themes
+
+Terz is an independent GPL-3.0 app. It is not affiliated with Spotify, Google, YouTube, or Qobuz. Source code, license, and contributor notices are available from the Terz website.
