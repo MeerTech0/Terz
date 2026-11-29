@@ -3,6 +3,8 @@ Terz source and licensing information
 
 Terz for Android is maintained by Terz Team and is a modified build of
 Meld (based on Metrolist). Original copyright and GPL notices are preserved.
+Terz source repository: https://github.com/MeerTech0/Terz
+Terz GitHub releases: https://github.com/MeerTech0/Terz/releases
 Original source: https://github.com/FrancescoGrazioso/Meld
 Upstream revision: c4ece2be95b6dcb61aeb0ca9dfb7f0c25a529056
 License: GNU General Public License, version 3.0 (GPL-3.0)
