@@ -7,8 +7,12 @@ workdir="$(mktemp -d)"
 trap 'rm -rf "$workdir"' EXIT HUP INT TERM
 
 git clone --depth 1 --branch main "$repo" "$workdir/source"
-cp -R "$workdir/source/website/." .
-mkdir -p downloads
+cp "$workdir/source/website/index.html" .
+cp "$workdir/source/website/source-info.txt" .
+cp "$workdir/source/website/updates.json" .
+mkdir -p assets downloads
+cp "$workdir/source/website/assets/terz-icon.png" assets/
+cp "$workdir/source/website/assets/terz-mark.svg" assets/
 curl -fsSL --retry 3 --max-time 180 "$release/Terz-v0.9.4.apk" -o downloads/Terz-v0.9.4.apk
 curl -fsSL --retry 3 --max-time 180 "$release/Terz-source-v0.9.4.tar.gz" -o downloads/Terz-source-v0.9.4.tar.gz
 printf '%s  %s\n' \
