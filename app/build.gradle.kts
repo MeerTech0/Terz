@@ -40,8 +40,8 @@ android {
         applicationId = applicationIdOverride ?: "com.terz.music"
         minSdk = 26
         targetSdk = 36
-        versionCode = 31
-        versionName = "0.9.5"
+        versionCode = 32
+        versionName = "0.9.6"
         val baseVersionName = requireNotNull(versionName)
         buildConfigField("String", "BASE_VERSION_NAME", "\"$baseVersionName\"")
         buildCommit?.let { versionName = "$baseVersionName+$it" }
