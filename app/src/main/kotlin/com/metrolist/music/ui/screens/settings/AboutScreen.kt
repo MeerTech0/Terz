@@ -331,7 +331,7 @@ fun AboutScreen(
                     modifier = Modifier.padding(vertical = 32.dp)
                 ) {
                     androidx.compose.foundation.Image(
-                        painter = painterResource(R.mipmap.ic_launcher),
+                        painter = painterResource(R.drawable.terz_brand_icon),
                         contentDescription = stringResource(R.string.metrolist),
                         modifier = Modifier
                             .size(80.dp)
@@ -388,7 +388,7 @@ fun AboutScreen(
             SectionHeader(stringResource(R.string.credits_developer))
     
             androidx.compose.foundation.Image(
-                painter = painterResource(R.mipmap.ic_launcher),
+                painter = painterResource(R.drawable.terz_brand_icon),
                 contentDescription = stringResource(R.string.credits_terz_team),
                 modifier = Modifier
                     .size(160.dp)

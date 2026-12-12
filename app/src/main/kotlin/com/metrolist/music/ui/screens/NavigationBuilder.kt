@@ -81,7 +81,16 @@ fun NavGraphBuilder.navigationBuilder(
     snackbarHostState: SnackbarHostState,
 ) {
     composable(Screens.Home.route) {
-        HomeScreen(snackbarHostState = snackbarHostState)
+        TerzHomeScreen(
+            onNavigateToPlayer = { navController.navigate("terz_player") },
+            onNavigateToMyMusic = { navController.navigate(Screens.Library.route) },
+        )
+    }
+
+    composable("terz_player") {
+        TerzNowPlayingScreen(
+            onBack = { navController.popBackStack() },
+        )
     }
 
     composable(Screens.Search.route) { backStackEntry ->
@@ -104,7 +113,9 @@ fun NavGraphBuilder.navigationBuilder(
     }
 
     composable(Screens.Library.route) {
-        LibraryScreen()
+        TerzMyMusicScreen(
+            onBack = { navController.popBackStack() },
+        )
     }
 
     composable(Screens.ListenTogether.route) {
