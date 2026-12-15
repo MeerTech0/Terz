@@ -1,20 +1,34 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "tag_name": "v0.9.5",
-    "name": "Terz 0.9.5",
-    "body": "Fixes the crash when opening About. The About screen now loads the Terz logo from a Compose-compatible PNG instead of adaptive-icon XML.",
-    "published_at": "2026-11-29T09:06:15Z",
+    "tag_name": "v0.9.6",
+    "name": "Terz 0.9.6",
+    "body": "Brand new neon headphones brand icon everywhere, Glass Theme UI with dedicated Home, My Music and Now Playing screens, and an About screen stability fix. IMPORTANT: signed with a new release key — uninstall the old Terz once, then install v0.9.6.",
+    "published_at": "2026-12-15T11:41:00Z",
     "assets": [
       {
-        "name": "Terz-v0.9.5.apk",
-        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.5.apk",
-        "size": 28170899,
-        "sha256": "2340c9f6fe56b9e61cf8dd70317ddfca280d081ba4cf0d28506bc61203a62b28"
+        "name": "Terz-v0.9.6.apk",
+        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.6.apk",
+        "size": 43240321,
+        "sha256": "01462d94052d3ccb4c1bd3211e161d18fde2617ccf922b1b4ce57767dafc95a9"
       }
     ]
   },
   "releases": [
+    {
+      "tag_name": "v0.9.6",
+      "name": "Terz 0.9.6",
+      "body": "Brand new neon headphones brand icon everywhere, Glass Theme UI with dedicated Home, My Music and Now Playing screens, and an About screen stability fix. IMPORTANT: signed with a new release key — uninstall the old Terz once, then install v0.9.6.",
+      "published_at": "2026-12-15T11:41:00Z",
+      "assets": [
+        {
+          "name": "Terz-v0.9.6.apk",
+          "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.6.apk",
+          "size": 43240321,
+          "sha256": "01462d94052d3ccb4c1bd3211e161d18fde2617ccf922b1b4ce57767dafc95a9"
+        }
+      ]
+    },
     {
       "tag_name": "v0.9.5",
       "name": "Terz 0.9.5",
