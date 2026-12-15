@@ -1,7 +1,11 @@
-"""Terz icon generator — neon green audio-play artwork pipeline.
+"""Terz icon generator — neon headphones artwork pipeline.
 
-Source art: assets/terz-icon-source.png (the brand icon, e.g. 1254x1254).
-Regenerates launcher icons, adaptive layers, store icons and site icons.
+Source art: assets/terz-icon-source.png (the brand icon, square).
+Regenerates EVERY branded image in the repo:
+  - launcher icons (legacy + adaptive layers + monochrome), 5 densities
+  - adaptive background PNG in mipmap-anydpi-v26 (wins on API 26+)
+  - in-app brand drawables (About screen, Wrapped intro, foregrounds)
+  - store icons (fastlane + playstore), site icon, asset copies
 """
 from pathlib import Path
 
@@ -52,6 +56,12 @@ def main() -> None:
         sq.save(d / "ic_launcher_foreground.png")
         monochrome(a, px).save(d / "ic_launcher_monochrome.png")
 
+    # adaptive background that wins on API 26+ (full-bleed art, xxxhdpi crisp)
+    (RES / "mipmap-anydpi-v26").mkdir(exist_ok=True)
+    a.resize((432, 432), Image.Resampling.LANCZOS).save(
+        RES / "mipmap-anydpi-v26/ic_launcher_background.png"
+    )
+
     # in-app foregrounds (glyph on transparent, centred)
     fg = Image.new("RGBA", (432, 432), (0, 0, 0, 0))
     inner = a.resize((300, 300), Image.Resampling.LANCZOS)
@@ -59,11 +69,21 @@ def main() -> None:
     fg.save(RES / "drawable-nodpi/ic_launcher_foreground.png")
     fg.save(RES / "drawable/ic_launcher_static_foreground.png")
 
+    # in-app brand images (About screen + Wrapped intro)
+    a.resize((512, 512), Image.Resampling.LANCZOS).save(
+        RES / "drawable-nodpi/terz_brand_icon.png"
+    )
+    a.resize((432, 432), Image.Resampling.LANCZOS).save(
+        RES / "drawable-nodpi/app_logo.png"
+    )
+
     # store / site / readme icons
     a.resize((512, 512), Image.Resampling.LANCZOS).save(
         ROOT / "fastlane/metadata/android/en-US/images/icon.png"
     )
     a.resize((512, 512), Image.Resampling.LANCZOS).save(ROOT / "assets/ic_launcher-playstore.png")
+    a.resize((512, 512), Image.Resampling.LANCZOS).save(ROOT / "app/src/main/ic_launcher-playstore.png")
+    a.resize((512, 512), Image.Resampling.LANCZOS).save(ROOT / "assets/terz-icon-new.png")
     a.resize((256, 256), Image.Resampling.LANCZOS).save(ROOT / "assets/terz-icon.png")
     (ROOT / "website/assets").mkdir(exist_ok=True)
     a.resize((256, 256), Image.Resampling.LANCZOS).save(ROOT / "website/assets/terz-icon.png")
