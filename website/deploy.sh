@@ -2,7 +2,7 @@
 set -eu
 
 repo="https://github.com/MeerTech0/Terz.git"
-release="https://github.com/MeerTech0/Terz/releases/download/v0.9.6"
+release="https://github.com/MeerTech0/Terz/releases/download/v0.9.7"
 workdir="$(mktemp -d)"
 trap 'rm -rf "$workdir"' EXIT HUP INT TERM
 
@@ -13,10 +13,10 @@ cp "$workdir/source/website/updates.json" .
 mkdir -p assets downloads
 cp "$workdir/source/website/assets/terz-icon.png" assets/
 cp "$workdir/source/website/assets/terz-mark.svg" assets/
-curl -fsSL --retry 3 --max-time 300 "$release/Terz-v0.9.6.apk" -o downloads/Terz-v0.9.6.apk
-curl -fsSL --retry 3 --max-time 300 "$release/terz-v0.9.6-source.zip" -o downloads/terz-v0.9.6-source.zip
+curl -fsSL --retry 3 --max-time 300 "$release/Terz-v0.9.7.apk" -o downloads/Terz-v0.9.7.apk
+curl -fsSL --retry 3 --max-time 300 "$release/terz-v0.9.7-source.zip" -o downloads/terz-v0.9.7-source.zip
 printf '%s  %s\n' \
-  '01462d94052d3ccb4c1bd3211e161d18fde2617ccf922b1b4ce57767dafc95a9' 'downloads/Terz-v0.9.6.apk' \
-  '6158e8cbfba618bfe9aa9560de544cdceeedae1d7ceece5538972594c7a9ce04' 'downloads/terz-v0.9.6-source.zip' \
+  '2f9bd6ed24209a966511320bc512a1f9a9883622ab22c07e6ea9c0e53705ef7b' 'downloads/Terz-v0.9.7.apk' \
+  '0b410f6e14c9576746b55d6edff5758088b61ac35c5b4224cfebb6d32bb6a006' 'downloads/terz-v0.9.7-source.zip' \
   > downloads/SHA256SUMS
 sha256sum -c downloads/SHA256SUMS

@@ -1,9 +1,39 @@
 {
   "redirects": [
-    { "source": "/downloads/Terz-v0.9.6.apk", "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.6/Terz-v0.9.6.apk", "permanent": false },
-    { "source": "/downloads/terz-v0.9.6-source.zip", "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.6/terz-v0.9.6-source.zip", "permanent": false },
-    { "source": "/downloads/Terz-v0.9.5.apk", "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.5/Terz-v0.9.5.apk", "permanent": false },
-    { "source": "/downloads/Terz-source-v0.9.5.tar.gz", "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.5/Terz-source-v0.9.5.tar.gz", "permanent": false },
-    { "source": "/assets/terz-icon.png", "destination": "https://raw.githubusercontent.com/MeerTech0/Terz/main/website/assets/terz-icon.png", "permanent": false }
+    {
+      "source": "/downloads/Terz-v0.9.7.apk",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.7/Terz-v0.9.7.apk",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/terz-v0.9.7-source.zip",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.7/terz-v0.9.7-source.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Terz-v0.9.6.apk",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.6/Terz-v0.9.6.apk",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/terz-v0.9.6-source.zip",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.6/terz-v0.9.6-source.zip",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Terz-v0.9.5.apk",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.5/Terz-v0.9.5.apk",
+      "permanent": false
+    },
+    {
+      "source": "/downloads/Terz-source-v0.9.5.tar.gz",
+      "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.5/Terz-source-v0.9.5.tar.gz",
+      "permanent": false
+    },
+    {
+      "source": "/assets/terz-icon.png",
+      "destination": "https://raw.githubusercontent.com/MeerTech0/Terz/main/website/assets/terz-icon.png",
+      "permanent": false
+    }
   ]
 }

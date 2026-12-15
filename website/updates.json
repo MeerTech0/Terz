@@ -1,20 +1,34 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "tag_name": "v0.9.6",
-    "name": "Terz 0.9.6",
-    "body": "Brand new neon headphones brand icon everywhere, Glass Theme UI with dedicated Home, My Music and Now Playing screens, and an About screen stability fix. IMPORTANT: signed with a new release key — uninstall the old Terz once, then install v0.9.6.",
-    "published_at": "2026-12-15T11:41:00Z",
+    "tag_name": "v0.9.7",
+    "name": "Terz 0.9.7",
+    "body": "The experimental Glass UI screens from v0.9.6 are completely removed — the stable classic interface is back. The neon headphones brand icon stays. Coming from v0.9.5 or older: uninstall once, then install (new signing key).",
+    "published_at": "2026-12-15T13:25:00Z",
     "assets": [
       {
-        "name": "Terz-v0.9.6.apk",
-        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.6.apk",
-        "size": 43240321,
-        "sha256": "01462d94052d3ccb4c1bd3211e161d18fde2617ccf922b1b4ce57767dafc95a9"
+        "name": "Terz-v0.9.7.apk",
+        "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.7.apk",
+        "size": 28568539,
+        "sha256": "2f9bd6ed24209a966511320bc512a1f9a9883622ab22c07e6ea9c0e53705ef7b"
       }
     ]
   },
   "releases": [
+    {
+      "tag_name": "v0.9.7",
+      "name": "Terz 0.9.7",
+      "body": "The experimental Glass UI screens from v0.9.6 are completely removed — the stable classic interface is back. The neon headphones brand icon stays. Coming from v0.9.5 or older: uninstall once, then install (new signing key).",
+      "published_at": "2026-12-15T13:25:00Z",
+      "assets": [
+        {
+          "name": "Terz-v0.9.7.apk",
+          "browser_download_url": "https://terz-music.vercel.app/downloads/Terz-v0.9.7.apk",
+          "size": 28568539,
+          "sha256": "2f9bd6ed24209a966511320bc512a1f9a9883622ab22c07e6ea9c0e53705ef7b"
+        }
+      ]
+    },
     {
       "tag_name": "v0.9.6",
       "name": "Terz 0.9.6",
