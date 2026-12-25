@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/downloads/Terz-iOS.ipa",
+      "destination": "https://github.com/MeerTech0/Terz-iOS/releases/download/v1.0.0/Terz-iOS.ipa",
+      "permanent": false
+    },
+    {
       "source": "/downloads/Terz-v0.9.7.apk",
       "destination": "https://github.com/MeerTech0/Terz/releases/download/v0.9.7/Terz-v0.9.7.apk",
       "permanent": false
